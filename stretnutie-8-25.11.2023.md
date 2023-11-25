@@ -25,4 +25,4 @@ prítomní: Michael, Mikalai, Filip, Adrián
 - Adrián -> všetko hotové vložiť do návrhu [issue #6](https://github.com/TIS2023-FMFI/vlaky/issues/6)
 - Filip -> [issue #8](https://github.com/TIS2023-FMFI/vlaky/issues/8) upravuje na základe stretnutia so zadávateľom, začína [issue #7](https://github.com/TIS2023-FMFI/vlaky/issues/7) časť z toho
 - Michael -> komunikácia na upravené UI a KP, komuníkácia celkovo, zistenie ako posielať mail na obnovu hesla
-- Mikalai -> pošle upravený [issue #10](https://github.com/TIS2023-FMFI/vlaky/issues/10), pracuje na [issue #13](https://github.com/TIS2023-FMFI/vlaky/issues/13)
+- Mikalai -> pracuje na [issue #13](https://github.com/TIS2023-FMFI/vlaky/issues/13) a [issue #21](https://github.com/TIS2023-FMFI/vlaky/issues/21)
