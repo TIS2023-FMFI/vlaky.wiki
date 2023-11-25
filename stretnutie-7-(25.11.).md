@@ -15,7 +15,7 @@ prítomní: Michael, Mikalai, Filip, Adrián
 
 ## úprava KP
 - prešli sme zmeny v KP
-- otázka ohladom registrácie užívateľa
+- otázka ohladom registrácie užívateľa na zadavatela
 
 ## pridanie kódu na git
 - bol pridaný súbor s kódom na github
