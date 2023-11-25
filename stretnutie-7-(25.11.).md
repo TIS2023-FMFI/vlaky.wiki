@@ -23,6 +23,6 @@ prítomní: Michael, Mikalai, Filip, Adrián
 
 ## rozdelenie práce
 - Adrián -> všetko hotové vložiť do návrhu [issue #6](https://github.com/TIS2023-FMFI/vlaky/issues/6)
-- Filip -> [issue #8](https://github.com/TIS2023-FMFI/vlaky/issues/8) upravuje na základe stretnutia so zadávateľom, začína [issue #7](https://github.com/TIS2023-FMFI/vlaky/issues/7) časť z toho
+- Filip -> [issue #8](https://github.com/TIS2023-FMFI/vlaky/issues/8) dokončiť, [issue #7](https://github.com/TIS2023-FMFI/vlaky/issues/7) čakáme na odpoveď
 - Michael -> komunikácia na upravené KP, písanie komentu k UML class diagramu
 - Mikalai -> pracuje na [issue #13](https://github.com/TIS2023-FMFI/vlaky/issues/13) a [issue #21](https://github.com/TIS2023-FMFI/vlaky/issues/21)
