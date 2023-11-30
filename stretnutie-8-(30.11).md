@@ -11,6 +11,7 @@ prítomní: Michael, Mikalai, Filip, Adrián
 
 ## návrh
 - bol urobený priebežný plán implementácie, takže pridať
+- diskutovany plan implementacie
 - plán implementácie sa pomlay bude rozdeľovať
 
 ## komunikácia
